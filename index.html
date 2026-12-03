@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff4e8">
+  <title>Esther's Igbo Lesson 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <h1>Esther's Igbo Lesson 1</h1>
+      <p class="note">Igbo is said EE-bo. Tap a picture to hear Mommy say the word.</p>
+    </header>
+
+    <div class="toolbar" role="group" aria-label="Lesson controls">
+      <button type="button" class="btn btn-play" id="play-all" aria-pressed="false">Play all</button>
+      <button type="button" class="btn btn-quiz" id="quiz-toggle">Quiz</button>
+    </div>
+
+    <section id="lesson-view" class="lesson-view" aria-label="Word cards">
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <section id="quiz-view" class="quiz-view" hidden>
+      <p class="quiz-prompt" id="quiz-prompt">What word did Mommy say?</p>
+      <button type="button" class="btn btn-again" id="hear-again">Hear it again</button>
+      <div class="quiz-choices" id="quiz-choices"></div>
+      <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+      <div class="star-burst" id="star-burst" aria-hidden="true"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
